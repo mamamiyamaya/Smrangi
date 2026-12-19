@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山裡的日常｜山裡的日子</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page journal-page">
+
+  <!-- 頂部導覽列 -->
+  <header class="topbar page-header">
+
+    <a class="home-brand" href="index.html">
+      <span class="brand-name">山裡的日子</span>
+    </a>
+
+    <a class="back-link" href="index.html">‹ 首頁</a>
+    <span class="mobile-brand">山裡的日子</span>
+
+    <nav class="page-nav">
+      <a href="about.html">關於我們</a>
+      <a href="wenyuan.html">泰雅文苑</a>
+      <a href="journal.html" aria-current="page">山裡日常</a>
+      <a href="gallery.html">攝影日記</a>
+      <a href="guestbook.html">留言簿</a>
+    </nav>
+
+  </header>
+
+  <main class="subpage">
+
+    <section class="page-heading">
+      <h1>山裡的日常</h1>
+      <p class="page-lead">
+        每一次相聚，都有值得記住的片刻。
+      </p>
+    </section>
+
+    <!-- 活動分類 -->
+    <div class="journal-filters" role="group" aria-label="活動分類">
+      <button data-filter="全部" aria-pressed="true">全部</button>
+      <button data-filter="課輔" aria-pressed="false">課輔</button>
+      <button data-filter="原夢營" aria-pressed="false">原夢營</button>
+      <button data-filter="原文之夜" aria-pressed="false">原文之夜</button>
+      <button data-filter="矮靈祭" aria-pressed="false">矮靈祭</button>
+      <button data-filter="報佳音" aria-pressed="false">報佳音</button>
+      <button data-filter="其他" aria-pressed="false">其他</button>
+    </div>
+
+    <!-- 活動紀錄 -->
+    <section class="journal-list">
+
+      <!-- 課輔 -->
+      <article class="journal-entry" data-category="課輔">
+
+        <figure class="image-frame journal-photo">
+          <span>課輔照片</span>
+          <img src="images/journal-01.jpg"
+               alt="課輔活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>平日課輔的日子</h2>
+          <span class="journal-category">課輔</span>
+          <p>在一次次的相處中，陪伴彼此共同成長。</p>
+        </div>
+
+      </article>
+      <article class="journal-entry" data-category="課輔">
+
+        <figure class="image-frame journal-photo">
+          <span>課輔照片</span>
+          <img src="images/journal-07.jpg"
+               alt="課輔活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>假日課輔的日子</h2>
+          <span class="journal-category">課輔</span>
+          <p>在一次次的相處中，陪伴彼此共同成長。</p>
+        </div>
+
+      </article>
+
+      <!-- 原夢營 -->
+      <article class="journal-entry" data-category="原夢營">
+
+        <figure class="image-frame journal-photo">
+          <span>原夢營照片</span>
+          <img src="images/journal-02.jpg"
+               alt="原夢營活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>一起度過的原夢營</h2>
+          <span class="journal-category">原夢營</span>
+          <p>收藏營隊中的歡笑與共同回憶。</p>
+        </div>
+
+      </article>
+
+      <!-- 原文之夜 -->
+      <article class="journal-entry" data-category="原文之夜">
+
+        <figure class="image-frame journal-photo">
+          <span>原文之夜照片</span>
+          <img src="images/journal-03.jpg"
+               alt="原文之夜活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>原文之夜</h2>
+          <span class="journal-category">原文之夜</span>
+          <p>透過影像留下活動中的點滴。</p>
+        </div>
+
+      </article>
+
+      <!-- 矮靈祭 -->
+      <article class="journal-entry" data-category="矮靈祭">
+
+        <figure class="image-frame journal-photo">
+          <span>矮靈祭照片</span>
+          <img src="images/journal-04.jpg"
+               alt="矮靈祭活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>矮靈祭</h2>
+          <span class="journal-category">矮靈祭</span>
+          <p>記錄值得珍惜的相遇與回憶。</p>
+        </div>
+
+      </article>
+
+      <!-- 報佳音 -->
+      <article class="journal-entry" data-category="報佳音">
+
+        <figure class="image-frame journal-photo christmas-art"
+                aria-hidden="true">
+          <div class="christmas-tree">
+            <span class="christmas-star">★</span>
+          </div>
+        </figure>
+
+        <div class="journal-copy">
+          <h2>報佳音</h2>
+          <span class="journal-category">報佳音</span>
+          <p>將祝福與溫暖留在這些日子裡。</p>
+        </div>
+
+      </article>
+
+      <!-- 其他 -->
+      <article class="journal-entry" data-category="其他">
+
+        <figure class="image-frame journal-photo">
+          <span>其他活動照片</span>
+          <img src="images/journal-06.jpg"
+               alt="其他活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>茶會</h2>
+          <span class="journal-category">其他</span>
+          <p>那些看似平凡，卻值得記下的山裡時光。</p>
+        </div>
+
+      </article>
+      <article class="journal-entry" data-category="其他">
+
+        <figure class="image-frame journal-photo">
+          <span>其他活動照片</span>
+          <img src="images/journal-08.jpg"
+               alt="其他活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>迎新</h2>
+          <span class="journal-category">其他</span>
+          <p>那些看似平凡，卻值得記下的山裡時光。</p>
+        </div>
+
+      </article>
+      <article class="journal-entry" data-category="其他">
+
+        <figure class="image-frame journal-photo">
+          <span>其他活動照片</span>
+          <img src="images/journal-09.jpg"
+               alt="其他活動紀錄"
+               onerror="this.hidden=true">
+        </figure>
+
+        <div class="journal-copy">
+          <h2>XX大會</h2>
+          <span class="journal-category">其他</span>
+          <p>那些看似平凡，卻值得記下的山裡時光。</p>
+        </div>
+
+      </article>
+
+    </section>
+
+    <p id="journal-empty" hidden>目前尚無此分類的活動紀錄。</p>
+
+  </main>
+
+  <footer class="footer page-footer">
+    <span class="footer-label">* Smrangi * Through my eyes *</span>
+    <span>Maya</span>
+  </footer>
+
+  <script src="journal.js"></script>
+
+</body>
+
+</html>

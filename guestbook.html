@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山裡的留言簿 | Smrangi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page guestbook-page">
+
+    <header class="topbar page-header">
+        <a class="home-brand" href="index.html">
+            <span class="brand-name">山裡的日子</span>
+        </a>
+
+        <a class="back-link" href="index.html">‹ 首頁</a>
+        <span class="mobile-brand">山裡的日子</span>
+
+        <nav class="page-nav">
+            <a href="about.html">關於我們</a>
+            <a href="wenyuan.html">泰雅文苑</a>
+            <a href="journal.html">山裡日常</a>
+            <a href="gallery.html">攝影日記</a>
+            <a href="guestbook.html" aria-current="page">留言簿</a>
+        </nav>
+    </header>
+
+    <main class="subpage">
+
+        <section class="page-heading">
+            <h1>山裡的留言簿</h1>
+            <p class="page-lead">記下一段值得回想的山裡時光。</p>
+        </section>
+
+        <div class="guestbook-layout">
+
+            <!-- 左、上側：留言展示 -->
+            <section class="guestbook-messages">
+
+                <h2>山裡的回憶</h2>
+
+                <div id="guest-list" aria-live="polite">
+                    <p class="guest-empty">
+                        等待第一段山裡的故事。
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- 右、下側：填寫留言 -->
+            <section class="guestbook-write">
+
+                <h2>留下一段回憶</h2>
+
+                <form id="guestbook-form">
+
+                    <label for="guest-name">你的名字 / 花名</label>
+                    <input
+                        type="text"
+                        id="guest-name"
+                        maxlength="24"
+                        placeholder="例如：Maya"
+                        required
+                    >
+
+                    <label for="guest-message">想留下的話</label>
+                    <textarea
+                        id="guest-message"
+                        rows="6"
+                        maxlength="250"
+                        placeholder="那些在山裡發生的小故事……"
+                        required
+                    ></textarea>
+
+                    <div class="guestbook-rules">
+                        <h3>留言的小約定</h3>
+                        <ul>
+                            <li>請以友善、尊重的方式分享回憶。</li>
+                            <li>請勿公開小朋友可被辨識的個人資訊或私事。</li>
+                            <li>留言將直接公開，管理員有權下架不適當的內容。</li>
+                        </ul>
+                    </div>
+
+                    <button id="guest-submit" type="submit" disabled>
+                        送出留言 →
+                    </button>
+
+                    <p id="guest-status" role="status">
+                        留言功能尚未連線。
+                    </p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer page-footer">
+        <span class="footer-label">* Smrangi * Through my eyes *</span>
+        <span>Maya</span>
+    </footer>
+
+    <!-- 載入 Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- 留言簿 JavaScript -->
+    <script src="guestbook.js"></script>
+
+</body>
+</html>

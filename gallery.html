@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>瑪雅的攝影日記｜山裡的日子</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page gallery-page">
+
+  <header class="topbar page-header">
+
+    <a class="home-brand" href="index.html">
+      <span class="brand-name">山裡的日子</span>
+    </a>
+
+    <a class="back-link" href="index.html">‹ 首頁</a>
+    <span class="mobile-brand">山裡的日子</span>
+
+    <nav class="page-nav">
+      <a href="about.html">關於我們</a>
+      <a href="wenyuan.html">泰雅文苑</a>
+      <a href="journal.html">山裡日常</a>
+      <a href="gallery.html" aria-current="page">攝影日記</a>
+      <a href="guestbook.html">留言簿</a>
+    </nav>
+
+  </header>
+
+  <main class="subpage">
+
+    <section class="page-heading">
+      <h1>瑪雅的攝影日記</h1>
+      <p class="page-lead">
+        從觀景的瞬間，走進相機裡的故事。
+      </p>
+    </section>
+
+    <!-- 相機回放介面 -->
+    <section class="camera-body">
+
+      <div class="camera-screen">
+
+        <div class="camera-status">
+          <button id="all-photos"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="photo-grid">ALL</button>
+          <span id="photo-number" aria-live="polite"></span>
+        </div>
+
+        <div class="camera-viewport">
+
+          <div class="camera-photo">
+            <span id="camera-placeholder">照片載入中</span>
+            <img id="camera-image" alt="" hidden>
+          </div>
+
+          <div id="photo-grid" class="photo-grid" hidden></div>
+
+        </div>
+
+        <div class="camera-info">
+          <span>Maya's GR IIIx</span>
+          <span id="photo-metadata"></span>
+        </div>
+
+      </div>
+
+      <!-- 相機操作按鈕 -->
+      <div class="camera-controls">
+
+        <button id="prev-photo" type="button"
+                aria-label="上一張照片">‹</button>
+
+        <button id="next-photo" type="button"
+                aria-label="下一張照片">›</button>
+
+      </div>
+
+    </section>
+
+    <!-- 照片文字 -->
+    <section class="gallery-caption">
+      <h2 id="photo-title"></h2>
+      <p id="photo-caption"></p>
+    </section>
+
+  </main>
+
+  <footer class="footer page-footer">
+    <span class="footer-label">* Smrangi * Through my eyes *</span>
+    <span>Maya</span>
+  </footer>
+
+  <script src="gallery.js"></script>
+
+</body>
+
+</html>

@@ -43,7 +43,7 @@ async function loadMessages() {
         if (data.length === 0) {
             const empty = document.createElement("p");
             empty.className = "guest-empty";
-            empty.textContent = "等待第一段山裡的故事。";
+            empty.textContent = "等待第一段山裡的故事……";
             guestList.appendChild(empty);
             return true;
         }
@@ -54,27 +54,26 @@ async function loadMessages() {
             const entry = document.createElement("article");
             entry.className = "guest-entry";
 
-            const header = document.createElement("div");
-            header.className = "guest-entry-header";
-
-            const name = document.createElement("strong");
-            name.className = "guest-entry-name";
-            name.textContent = item.author;
-
             const date = document.createElement("time");
             date.className = "guest-entry-date";
             date.dateTime = item.created_at;
             date.textContent = new Date(item.created_at)
                 .toLocaleDateString("zh-TW", {
-                    timeZone: "Asia/Taipei"
-                });
+                    timeZone: "Asia/Taipei",
+                    year: "numeric",
+                    month: "2-digit",
+                    day: "2-digit"
+                }).replace(/\//g, ".");
 
             const message = document.createElement("p");
             message.className = "guest-entry-text";
             message.textContent = item.message;
 
-            header.append(name, date);
-            entry.append(header, message);
+            const name = document.createElement("span");
+            name.className = "guest-entry-name";
+            name.textContent = "/ " + item.author;
+
+            entry.append(date, message, name);
             guestList.appendChild(entry);
 
         });

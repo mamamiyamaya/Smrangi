@@ -2,128 +2,128 @@
 const photos = [
   {
     src: "images/gallery-01.jpg",
-    title: "第一張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "十月午後，踏了踏小溪，凸面鏡裡可愛的大家",
+    date: "2026.10.10",
     settings: ""
   },
   {
     src: "images/gallery-02.jpg",
-    title: "第二張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "早 and 晚餐，腳踏車 and 咖啡",
+    date: "2026.10.10",
     settings: ""
   },
   {
     src: "images/gallery-03.jpg",
-    title: "第三張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "雨鞋選手，揮棒打筷子",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-04.jpg",
-    title: "第四張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "如夢一般",
+    date: "2026.12.06",
     settings: ""
   },
   {
     src: "images/gallery-05.jpg",
-    title: "第五張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "廚房守門員，守住這一橘",
+    date: "2026.12.06",
     settings: ""
   },
   {
     src: "images/gallery-06.jpg",
-    title: "第六張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "扶手貓曬太陽",
+    date: "2026.12.06",
     settings: ""
   },
   {
     src: "images/gallery-07.jpg",
-    title: "第七張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "體育課打羽球",
+    date: "2026.10.09",
     settings: ""
   },
   {
     src: "images/gallery-08.jpg",
-    title: "第八張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "十年大祭的天空",
+    date: "2026.11.22",
     settings: ""
   },
   {
     src: "images/gallery-09.jpg",
-    title: "第九張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "肉絲炒飯加上黑松沙士",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-10.jpg",
-    title: "第十張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "小錦屏漂亮...",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-11.jpg",
-    title: "第十一張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "來耶一張",
+    date: "2026.10.09",
     settings: ""
   },
   {
     src: "images/gallery-12.jpg",
-    title: "第十二張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "總是那麼有活力的山",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-13.jpg",
-    title: "第十三張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "可愛司令台",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-14.jpg",
-    title: "第十四張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "橘色的大同電鍋",
+    date: "2026.10.09",
     settings: ""
   },
   {
     src: "images/gallery-15.jpg",
-    title: "第十五張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "另個角度的山",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-16.jpg",
-    title: "第十六張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "適合養老了",
+    date: "2026.10.09",
     settings: ""
   },
   {
     src: "images/gallery-17.jpg",
-    title: "第十七張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "歲數不明的狗，車下乘涼",
+    date: "2026.09.28",
     settings: ""
   },
   {
     src: "images/gallery-18.jpg",
-    title: "第十八張照片",
-    caption: "",
-    date: "",
+    title: "",
+    caption: "走走走走走走走走走走走",
+    date: "2026.10.09",
     settings: ""
   }
 ];

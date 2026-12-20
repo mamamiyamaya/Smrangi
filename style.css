@@ -515,8 +515,49 @@ h1 {
   color: var(--red);
 }
 
+/* 標題 */
+
+#journal-top {
+    scroll-margin-top: 24px;
+}
+
+/* 底部連結 */
+
+.subpage.journal-subpage {
+    padding-bottom: 0;
+}
+
+.journal-bottom-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 0;
+}
+
+/* 文字連結 */
+
+.journal-ig-link,
+.journal-back-top {
+    color: var(--coffee);
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.journal-ig-link span {
+    color: var(--red);
+    font-weight: 600;
+}
+
+.journal-ig-link:hover,
+.journal-back-top:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
 /* ========================
-   瑪雅的攝影日記
+   攝影日記
 ======================== */
 
 .camera-body {
@@ -1000,7 +1041,7 @@ h1 {
 }
 
 .venue-copy h2 {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .venue-copy p {
@@ -1014,6 +1055,22 @@ h1 {
 .venue-hero {
   width: 100%;
   aspect-ratio: 7 / 5;
+}
+
+/* 泰雅文苑 - 手機版連結提示 */
+
+.map-link,
+.youtube-link {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.map-link::after,
+.youtube-link::after {
+    content: " ↗";
+    font-size: 0.75em;
+    color: var(--red);
 }
 
 /* 山裡的日常手機版 */
@@ -1045,6 +1102,18 @@ h1 {
 
 .journal-copy p {
   font-size: 14px;
+}
+
+.journal-ig-link,
+.journal-back-top {
+    font-size: 12px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.journal-bottom-links {
+    padding: 16px 0;
 }
 
 /* 攝影日記手機版 */

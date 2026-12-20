@@ -87,7 +87,7 @@ const photos = [
   {
     src: "images/gallery-13.jpg",
     title: "",
-    caption: "可愛司令台",
+    caption: "可愛司令台，泳池籃球場",
     date: "2026.09.28",
     settings: ""
   },
@@ -108,7 +108,7 @@ const photos = [
   {
     src: "images/gallery-16.jpg",
     title: "",
-    caption: "適合養老了",
+    caption: "宜居宜養老",
     date: "2026.10.09",
     settings: ""
   },
